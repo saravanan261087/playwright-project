@@ -38,17 +38,11 @@ async def test_operations(page):
 
     cirrus = CirrusPage(page)
 
-    await cirrus.open_device(
-        GUID
-    )
+    await cirrus.open_device(GUID)
 
-    executor = OperationService(
-        cirrus
-    )
+    executor = OperationService(cirrus)
 
-    transaction = TransactionService(
-        page
-    )
+    transaction = TransactionService(page)
 
     passed_operations = []
     failed_operations = []
