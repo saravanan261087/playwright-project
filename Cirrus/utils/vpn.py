@@ -1,4 +1,5 @@
 import requests
+import urllib3
 
 class VPNChecker:
 
@@ -6,6 +7,7 @@ class VPNChecker:
     def validate():
 
         try:
+            urllib3.disable_warnings()
             response = requests.get(
                 "https://10.41.177.62:8443",
                 verify=False,
