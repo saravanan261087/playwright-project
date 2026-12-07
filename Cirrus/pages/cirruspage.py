@@ -60,11 +60,11 @@ class CirrusPage:
         await operation_input.fill(
             operation_name
         )
-
+       
         await self.page.wait_for_timeout(
             6000
         )
-
+      
         await self.page.get_by_role(
             "button",
             name=operation_name

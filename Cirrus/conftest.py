@@ -9,7 +9,7 @@ async def page():
 
         browser = await p.chromium.launch(
             channel="chrome",
-            headless=True
+            headless=False
         )
 
         context = await browser.new_context(

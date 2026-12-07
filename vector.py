@@ -1,15 +1,10 @@
-def generate_emails():
+from playwright.sync_api import sync_playwright
 
-    count = 1
+def test_google():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
 
-    while True:
+        page.goto("https://google.com")
 
-        yield f"user{count}@test.com"
-
-        count += 1
-
-emails = generate_emails()
-
-print(next(emails))
-print(next(emails))
-print(next(emails))
+        browser.close()
