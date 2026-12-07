@@ -10,7 +10,7 @@ DB_CONFIG = {
     "password": "cirrusdevicetestpass123"
 }
 
-HEADLESS = False
+HEADLESS = True
 
 TRANSACTION_WAIT_ATTEMPTS = 11
 TRANSACTION_WAIT_SECONDS = 30
