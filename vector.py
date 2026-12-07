@@ -1,7 +1,15 @@
-from sentence_transformers import SentenceTransformer
+def generate_emails():
 
-model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+    count = 1
 
-model.save(r"C:\Models\all-MiniLM-L6-v2")
+    while True:
 
-print("Model downloaded")
+        yield f"user{count}@test.com"
+
+        count += 1
+
+emails = generate_emails()
+
+print(next(emails))
+print(next(emails))
+print(next(emails))
