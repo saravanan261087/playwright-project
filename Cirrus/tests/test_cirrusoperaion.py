@@ -33,7 +33,7 @@ async def test_operations(page):
 
     report_path = os.path.join(
         output_folder,
-        "Execution_Report.txt"
+        "Cirrus_Execution_Report.txt"
     )
 
     cirrus = CirrusPage(page)
